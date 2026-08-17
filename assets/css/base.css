@@ -1,0 +1,317 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: 5.5rem;
+  background-color: var(--surface-0);
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  max-width: 100%;
+  overflow-x: hidden;
+  font-family: var(--font-body);
+  font-size: var(--fs-base);
+  line-height: var(--lh-body);
+  color: var(--text-primary);
+  background-color: var(--surface-0);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  pointer-events: none;
+  background-image: url("../img/noise.png");
+  background-repeat: repeat;
+  background-size: 256px 256px;
+  opacity: 0.16;
+  mix-blend-mode: overlay;
+}
+
+.page-fade {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 25vh;
+  z-index: 30;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.page-fade i {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.page-fade i:nth-child(1) {
+  z-index: 1;
+  backdrop-filter: blur(0.04px);
+  -webkit-backdrop-filter: blur(0.04px);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 12.5%, #000 25%, transparent 37.5%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 12.5%, #000 25%, transparent 37.5%);
+}
+
+.page-fade i:nth-child(2) {
+  z-index: 2;
+  backdrop-filter: blur(0.08px);
+  -webkit-backdrop-filter: blur(0.08px);
+  mask-image: linear-gradient(to bottom, transparent 12.5%, #000 25%, #000 37.5%, transparent 50%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 12.5%, #000 25%, #000 37.5%, transparent 50%);
+}
+
+.page-fade i:nth-child(3) {
+  z-index: 3;
+  backdrop-filter: blur(0.16px);
+  -webkit-backdrop-filter: blur(0.16px);
+  mask-image: linear-gradient(to bottom, transparent 25%, #000 37.5%, #000 50%, transparent 62.5%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 25%, #000 37.5%, #000 50%, transparent 62.5%);
+}
+
+.page-fade i:nth-child(4) {
+  z-index: 4;
+  backdrop-filter: blur(0.31px);
+  -webkit-backdrop-filter: blur(0.31px);
+  mask-image: linear-gradient(to bottom, transparent 37.5%, #000 50%, #000 62.5%, transparent 75%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 37.5%, #000 50%, #000 62.5%, transparent 75%);
+}
+
+.page-fade i:nth-child(5) {
+  z-index: 5;
+  backdrop-filter: blur(0.63px);
+  -webkit-backdrop-filter: blur(0.63px);
+  mask-image: linear-gradient(to bottom, transparent 50%, #000 62.5%, #000 75%, transparent 87.5%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 50%, #000 62.5%, #000 75%, transparent 87.5%);
+}
+
+.page-fade i:nth-child(6) {
+  z-index: 6;
+  backdrop-filter: blur(1.25px);
+  -webkit-backdrop-filter: blur(1.25px);
+  mask-image: linear-gradient(to bottom, transparent 62.5%, #000 75%, #000 87.5%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 62.5%, #000 75%, #000 87.5%, transparent 100%);
+}
+
+.page-fade i:nth-child(7) {
+  z-index: 7;
+  backdrop-filter: blur(2.5px);
+  -webkit-backdrop-filter: blur(2.5px);
+  mask-image: linear-gradient(to bottom, transparent 75%, #000 87.5%, #000 100%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 75%, #000 87.5%, #000 100%);
+}
+
+.page-fade i:nth-child(8) {
+  z-index: 8;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  mask-image: linear-gradient(to bottom, transparent 87.5%, #000 100%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 87.5%, #000 100%);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+ul,
+ol,
+dl {
+  margin: 0;
+  padding: 0;
+}
+
+button {
+  background: none;
+  border: 0;
+  cursor: pointer;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 100;
+  padding: 0.6rem 1rem;
+  background: var(--surface-ink);
+  color: var(--text-on-ink);
+  border-radius: var(--radius-pill);
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.js .reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 0.7s var(--ease-out) calc(var(--i, 0) * 60ms),
+    transform 0.7s var(--ease-out) calc(var(--i, 0) * 60ms);
+}
+
+.js .reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+
+.cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 80;
+  pointer-events: none;
+  display: none;
+  will-change: transform;
+  opacity: 1;
+  transition: opacity 0.2s ease;
+}
+
+html.has-cursor .cursor {
+  display: block;
+}
+
+.cursor.is-hidden {
+  opacity: 0;
+}
+
+.cursor__blob {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  mix-blend-mode: exclusion;
+  white-space: nowrap;
+  transform-origin: top center;
+  transition:
+    width 0.4s cubic-bezier(0.22, 1.4, 0.36, 1),
+    height 0.4s cubic-bezier(0.22, 1.4, 0.36, 1),
+    padding 0.4s cubic-bezier(0.22, 1.4, 0.36, 1);
+}
+
+.cursor.is-grow .cursor__blob {
+  width: 20px;
+  height: 20px;
+}
+
+.cursor.is-label .cursor__blob {
+  width: max-content;
+  height: max-content;
+  padding: 8px 12px;
+}
+
+.cursor__label {
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  color: #000;
+  opacity: 0;
+  max-width: 0;
+  overflow: hidden;
+  transition:
+    opacity 0.28s cubic-bezier(0.44, 0, 0.56, 1),
+    max-width 0.4s cubic-bezier(0.22, 1.4, 0.36, 1);
+}
+
+.cursor.is-label .cursor__label {
+  opacity: 1;
+  max-width: 12em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .js .reveal,
+  .js .reveal.is-in {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  html.has-cursor .cursor {
+    display: none;
+  }
+}

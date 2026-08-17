@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 800" fill="none">
+  <rect width="1160" height="800" fill="#111"/>
+  <text x="120" y="380" fill="#fff" font-size="64" font-family="Inter, sans-serif" font-weight="700">åhè\Á</text>
+  <text x="120" y="450" fill="#8A8A8A" font-size="28" font-family="Inter, sans-serif">9H · ¡SŒ · ‚õ</text>
+  <circle cx="980" cy="400" r="54" fill="#fff"/>
+  <path d="M962 400h36M982 380l20 20-20 20" stroke="#111" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

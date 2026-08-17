@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 800" fill="none">
+  <rect width="1160" height="800" fill="#E7EEE9"/>
+  <rect x="90" y="80" width="980" height="640" rx="28" fill="#fff"/>
+  <rect x="130" y="120" width="220" height="28" rx="8" fill="#111"/>
+  <rect x="130" y="168" width="160" height="14" rx="7" fill="#C9C9CC"/>
+  <g transform="translate(130,220)">
+    <rect width="140" height="90" rx="12" fill="#DCE8E1"/>
+    <rect x="160" width="140" height="90" rx="12" fill="#111"/>
+    <rect x="320" width="140" height="90" rx="12" fill="#F1F1F3"/>
+    <rect x="480" width="140" height="90" rx="12" fill="#DCE8E1"/>
+    <rect y="110" width="140" height="90" rx="12" fill="#F1F1F3"/>
+    <rect x="160" y="110" width="140" height="90" rx="12" fill="#DCE8E1"/>
+    <rect x="320" y="110" width="140" height="90" rx="12" fill="#111"/>
+    <rect x="480" y="110" width="140" height="90" rx="12" fill="#F1F1F3"/>
+  </g>
+  <rect x="780" y="220" width="240" height="420" rx="20" fill="#111"/>
+  <rect x="808" y="256" width="184" height="18" rx="9" fill="#fff"/>
+  <rect x="808" y="300" width="140" height="12" rx="6" fill="#666"/>
+  <rect x="808" y="340" width="184" height="64" rx="12" fill="#2A2A2E"/>
+  <rect x="808" y="420" width="184" height="64" rx="12" fill="#2A2A2E"/>
+  <text x="130" y="680" fill="#8A8A8A" font-size="22" font-family="Inter, sans-serif">Library Booking</text>
+</svg>
